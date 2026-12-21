@@ -23,7 +23,7 @@
 # `docker build --build-arg RUST_IMAGE=...` for local experiments.
 ARG RUST_IMAGE=rust:1.99-bookworm@sha256:e9da6f6c3ed5095fd5d33bf7cdf309830a178a8147888f1b2f76d5769bd9306c
 # Use the numeric Debian alias so Renovate can order tag upgrades.
-ARG DEBIAN_IMAGE=debian:13-slim@sha256:89c1ea91e897f0fe0a3731595330bc45b8bdef4047464a07116f891a94054b31
+ARG DEBIAN_IMAGE=debian:13-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979
 
 FROM ${RUST_IMAGE} AS build
 WORKDIR /build
